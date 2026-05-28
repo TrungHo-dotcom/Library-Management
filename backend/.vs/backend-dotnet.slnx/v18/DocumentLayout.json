@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Library-Management\\library-management\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\BookController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Controllers\\BookController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\AdminDashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Controllers\\AdminDashboardController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\BorrowBookRequestsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Controllers\\BorrowBookRequestsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\FileService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Services\\FileService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\IFileService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Services\\IFileService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Seeder\\AdminSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Seeder\\AdminSeeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\Room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Models\\Room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\DocumentType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Enums\\DocumentType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\DTOs\\BorrowBooks\\BorrowBookResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\DTOs\\BorrowBooks\\BorrowBookResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\BookCategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Enums\\BookCategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\BookPendingStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Enums\\BookPendingStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\BorrowBookRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Models\\BorrowBookRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\RoomReservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Models\\RoomReservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Enums\\Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\ReservationStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Enums\\ReservationStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Services\\AuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Services\\IAuthService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Context\\LibraryManagementDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Context\\LibraryManagementDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Library-Management\\library-management\\backend\\backend-dotnet\\backend-dotnet.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend-dotnet\\backend-dotnet.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminDashboardController.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\AdminDashboardController.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Controllers\\AdminDashboardController.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\AdminDashboardController.cs",
+              "RelativeToolTip": "backend-dotnet\\Controllers\\AdminDashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T11:41:40.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BorrowBookRequestsController.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\BorrowBookRequestsController.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Controllers\\BorrowBookRequestsController.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\BorrowBookRequestsController.cs",
+              "RelativeToolTip": "backend-dotnet\\Controllers\\BorrowBookRequestsController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T10:29:31.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Services\\FileService.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\FileService.cs",
+              "RelativeToolTip": "backend-dotnet\\Services\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:58:06.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\IFileService.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Services\\IFileService.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\IFileService.cs",
+              "RelativeToolTip": "backend-dotnet\\Services\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:57:46.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\BookController.cs",
+              "RelativeToolTip": "backend-dotnet\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:52:27.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminSeeder.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Seeder\\AdminSeeder.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Seeder\\AdminSeeder.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Seeder\\AdminSeeder.cs",
+              "RelativeToolTip": "backend-dotnet\\Seeder\\AdminSeeder.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCwAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:38:09.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Models\\Room.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\Room.cs",
+              "RelativeToolTip": "backend-dotnet\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:41:16.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\User.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Models\\User.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\User.cs",
+              "RelativeToolTip": "backend-dotnet\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:26:38.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DocumentType.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\DocumentType.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Enums\\DocumentType.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\DocumentType.cs",
+              "RelativeToolTip": "backend-dotnet\\Enums\\DocumentType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:13:41.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BorrowBookResponseDto.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\DTOs\\BorrowBooks\\BorrowBookResponseDto.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\DTOs\\BorrowBooks\\BorrowBookResponseDto.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\DTOs\\BorrowBooks\\BorrowBookResponseDto.cs",
+              "RelativeToolTip": "backend-dotnet\\DTOs\\BorrowBooks\\BorrowBookResponseDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T07:52:32.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "backend-dotnet\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:37:38.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookCategory.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\BookCategory.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Enums\\BookCategory.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\BookCategory.cs",
+              "RelativeToolTip": "backend-dotnet\\Enums\\BookCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T10:46:09.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookPendingStatus.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\BookPendingStatus.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Enums\\BookPendingStatus.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\BookPendingStatus.cs",
+              "RelativeToolTip": "backend-dotnet\\Enums\\BookPendingStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:13:39.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BorrowBookRequest.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\BorrowBookRequest.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Models\\BorrowBookRequest.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\BorrowBookRequest.cs",
+              "RelativeToolTip": "backend-dotnet\\Models\\BorrowBookRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:12:35.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Program.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Program.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Program.cs",
+              "RelativeToolTip": "backend-dotnet\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAkwEIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:55:56.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoomReservation.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\RoomReservation.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Models\\RoomReservation.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\RoomReservation.cs",
+              "RelativeToolTip": "backend-dotnet\\Models\\RoomReservation.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wCYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:12:40.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\Role.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Enums\\Role.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\Role.cs",
+              "RelativeToolTip": "backend-dotnet\\Enums\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:13:40.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReservationStatus.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\ReservationStatus.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Enums\\ReservationStatus.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Enums\\ReservationStatus.cs",
+              "RelativeToolTip": "backend-dotnet\\Enums\\ReservationStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T09:13:40.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\AuthService.cs",
+              "RelativeToolTip": "backend-dotnet\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:40:35.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Services\\IAuthService.cs",
+              "RelativeToolTip": "backend-dotnet\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T08:23:10.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LibraryManagementDbContext.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Context\\LibraryManagementDbContext.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Context\\LibraryManagementDbContext.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Context\\LibraryManagementDbContext.cs",
+              "RelativeToolTip": "backend-dotnet\\Context\\LibraryManagementDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA0wBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:58:23.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "backend-dotnet\\Models\\Book.cs",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\Models\\Book.cs",
+              "RelativeToolTip": "backend-dotnet\\Models\\Book.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:57:43.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\appsettings.json",
+              "RelativeDocumentMoniker": "backend-dotnet\\appsettings.json",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\appsettings.json",
+              "RelativeToolTip": "backend-dotnet\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T07:56:00.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "backend-dotnet.http",
+              "DocumentMoniker": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\backend-dotnet.http",
+              "RelativeDocumentMoniker": "backend-dotnet\\backend-dotnet.http",
+              "ToolTip": "C:\\Library-Management\\library-management\\backend\\backend-dotnet\\backend-dotnet.http",
+              "RelativeToolTip": "backend-dotnet\\backend-dotnet.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-15T07:55:59.269Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
